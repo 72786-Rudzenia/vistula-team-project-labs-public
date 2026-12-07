@@ -1,0 +1,2 @@
+# REST 01 — Book response metadata
+Add a JSON property studentId to each book returned by GET /api/books and GET /api/books/{id}. It must return your public GitHub login, not a real university ID. Use a computed getter annotated @Transient (jakarta.persistence) if needed; the value need not be persisted. Do not read it from the request. Existing CRUD must still work. Commit: rest task-01: add book metadata.

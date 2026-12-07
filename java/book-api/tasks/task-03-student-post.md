@@ -1,0 +1,2 @@
+# REST 03 — POST student information
+Implement POST /api/student. Accept JSON with studentId, groupId, firstName, lastName (synthetic data). Return HTTP 200 and the same JSON values. Log a line containing "Info from studentId=" followed by YOUR public login, plus the incoming studentId, firstName and lastName. The first identifier must be yours, not supplied by the request. Use SLF4J or console output. No persistence required. Commit separately.

@@ -1,0 +1,2 @@
+# Task 02 — Inheritance and polymorphism
+Implement Rectangle and Circle as subclasses of Shape. The base class already stores the name. Rectangle has width and height; Circle has radius. Use the supplied constructors; store dimensions privately. Implement area() (width × height or PI × radius²). A list of Shape should work polymorphically. No need to validate negative dimensions for this exercise. Commit separately.

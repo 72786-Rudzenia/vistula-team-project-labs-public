@@ -1,0 +1,1 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><parent><groupId>edu.vistula.labs</groupId><artifactId>fundamentals</artifactId><version>1.0-SNAPSHOT</version></parent><artifactId>task-01-student</artifactId></project>

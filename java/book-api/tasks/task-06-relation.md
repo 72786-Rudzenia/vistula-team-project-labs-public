@@ -1,0 +1,2 @@
+# REST 06 — Author to books
+Requires task 05. Model a many-to-one relation from Book to Author using JPA. One author may have multiple books. Extend POST and PUT /api/books to accept authorId (optional), resolve it from the database, and return 404 for a non-existent author. Expose authorId in book JSON (null if none), not a recursively nested graph. GET /api/authors/{id}/books returns only that author's books. Keep earlier CRUD working; avoid recursive serialization. A DTO is recommended. Commit separately.
